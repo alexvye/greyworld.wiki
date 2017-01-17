@@ -1,3 +1,6 @@
 Welcome to the greyworld wiki!
 
 == Actions ==
+* dig(d) [direction]
+* move(m) [direction]
+* 
